@@ -5636,6 +5636,16 @@
 	)
 	(wire
 		(pts
+			(xy 212.09 53.34) (xy 227.33 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ce5d27e-b329-4676-9c17-26f1bd37cc88")
+	)
+	(wire
+		(pts
 			(xy 218.44 36.83) (xy 214.63 36.83)
 		)
 		(stroke
@@ -6233,16 +6243,6 @@
 			(type default)
 		)
 		(uuid "b3cdc8ec-c058-45a8-b0b3-59de6aa4e37e")
-	)
-	(wire
-		(pts
-			(xy 212.09 53.34) (xy 227.33 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b79d60a8-1a61-41d4-b839-18c125eb2c3e")
 	)
 	(wire
 		(pts
@@ -11113,7 +11113,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "8MHz"
+		(property "Value" "12MHz"
 			(at 230.632 51.054 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11172,6 +11172,17 @@
 			(at 217.17 53.34 0)
 			(hide yes)
 			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Model" "abm8g-12.000mhz-4y-t3"
+			(at 229.87 53.34 90)
+			(hide yes)
+			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
